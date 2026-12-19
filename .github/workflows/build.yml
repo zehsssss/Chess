@@ -32,4 +32,3 @@ jobs:
         with:
           name: ChessArena-apk
           path: ChessArena/android/app/build/outputs/apk/debug/app-debug.apk
-          
